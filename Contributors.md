@@ -17,5 +17,5 @@ MASTER OF FINANCE
 Open University of Hong Kong  
 BACHELOR OF SCIENCE IN MATHEMATICS
 
-##Publications
+###Publications
 [Determining the accuracy of budgets : a machine learning application for budget change pattern recognition] (http://unitec.researchbank.ac.nz/handle/10652/2036)
