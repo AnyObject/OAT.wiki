@@ -8,11 +8,14 @@ Hardware and software design development
 
 
 ###Education
-UNITEC INSTITUTE OF TECHNOLOGY, AUCKLAND  
+Unitec Institute of Technology  
 MASTER OF COMPUTING WITH HONOURS
 
-CURTIN UNIVERSITY OF TECHNOLOGY  
+Curtin University of Technology  
 MASTER OF FINANCE
 
-OPEN UNIVERSITY OF HONG KONG  
+Open University of Hong Kong  
 BACHELOR OF SCIENCE IN MATHEMATICS
+
+##Publications
+[Determining the accuracy of budgets : a machine learning application for budget change pattern recognition] (http://unitec.researchbank.ac.nz/handle/10652/2036)
