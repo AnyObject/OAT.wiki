@@ -4,7 +4,7 @@ Auckland, New Zealand
 
 
 ###Specialities
-Hardware and software developer
+Hardware and software design development
 
 
 ###Education
