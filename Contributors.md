@@ -1,0 +1,18 @@
+##Antonio Yip
+Founder of AnyObject Ltd.  
+Auckland, New Zealand
+
+
+###Specialities
+Hardware and software developer
+
+
+###Education
+UNITEC INSTITUTE OF TECHNOLOGY, AUCKLAND  
+MASTER OF COMPUTING WITH HONOURS
+
+CURTIN UNIVERSITY OF TECHNOLOGY  
+MASTER OF FINANCE
+
+OPEN UNIVERSITY OF HONG KONG  
+BACHELOR OF SCIENCE IN MATHEMATICS
